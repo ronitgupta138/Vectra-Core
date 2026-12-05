@@ -3,3 +3,4 @@
 - feat(sq8): scalar quantization encoder/decoder
 - feat(index): Loom concurrent insert
 - perf(cache): L1 distance cache
+- test(fuzz): search accuracy fuzz tests
