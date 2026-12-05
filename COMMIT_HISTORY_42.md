@@ -2,3 +2,4 @@
 - feat(hnsw): diversity pruning & neighbor selection
 - feat(sq8): scalar quantization encoder/decoder
 - feat(index): Loom concurrent insert
+- perf(cache): L1 distance cache
