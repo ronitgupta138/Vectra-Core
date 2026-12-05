@@ -1,1 +1,2 @@
 - feat(vector): distance metric interfaces
+- feat(hnsw): diversity pruning & neighbor selection
