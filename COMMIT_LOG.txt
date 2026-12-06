@@ -6,3 +6,4 @@
 - test(spatial): verify 38,400+ QPS across 650,000+ census settlements
 - docs(specs): document vector distance metrics (Cosine, L2, Inner Product)
 - refactor(loom): optimize virtual thread worker pool for spatial query routing
+- feat(filter): add metadata filtering support to HNSW graph traversal
