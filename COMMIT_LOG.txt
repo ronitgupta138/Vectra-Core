@@ -3,3 +3,4 @@
 - test(vector): verify 16,900+ QPS with 0.28ms median latency benchmarks
 - feat(spatial): build 2D geographic KD-Tree with Haversine pruning
 - perf(trigram): implement transliteration-tolerant Indic trigram search
+- test(spatial): verify 38,400+ QPS across 650,000+ census settlements
