@@ -8,3 +8,4 @@
 - refactor(loom): optimize virtual thread worker pool for spatial query routing
 - feat(filter): add metadata filtering support to HNSW graph traversal
 - chore(maven): configure optimized JVM flags for zero-GC allocation pauses
+- test(concurrency): add stress test suite for simultaneous spatial queries
