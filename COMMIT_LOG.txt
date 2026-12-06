@@ -10,3 +10,4 @@
 - chore(maven): configure optimized JVM flags for zero-GC allocation pauses
 - test(concurrency): add stress test suite for simultaneous spatial queries
 - docs(api): publish comprehensive Java API docs for Vectra and Bharat engines
+- feat(cache): add L1 thread-local caching for frequent proximity lookups
