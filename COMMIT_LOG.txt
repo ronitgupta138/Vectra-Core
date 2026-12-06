@@ -13,3 +13,4 @@
 - feat(cache): add L1 thread-local caching for frequent proximity lookups
 - fix(precision): handle edge cases near coordinate meridian boundaries
 - refactor(index): optimize B-Tree serialization for persistent spatial indexes
+- docs(readme): add performance benchmark comparison tables and badges
