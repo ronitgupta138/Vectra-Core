@@ -9,3 +9,4 @@
 - feat(filter): add metadata filtering support to HNSW graph traversal
 - chore(maven): configure optimized JVM flags for zero-GC allocation pauses
 - test(concurrency): add stress test suite for simultaneous spatial queries
+- docs(api): publish comprehensive Java API docs for Vectra and Bharat engines
