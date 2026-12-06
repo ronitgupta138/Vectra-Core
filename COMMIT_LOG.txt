@@ -1,1 +1,2 @@
 - feat(hnsw): implement in-memory HNSW approximate nearest neighbor index
+- perf(sq8): add 8-bit scalar quantization (SQ8) for 75% RAM reduction
