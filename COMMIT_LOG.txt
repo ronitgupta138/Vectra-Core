@@ -1,3 +1,4 @@
 - feat(hnsw): implement in-memory HNSW approximate nearest neighbor index
 - perf(sq8): add 8-bit scalar quantization (SQ8) for 75% RAM reduction
 - test(vector): verify 16,900+ QPS with 0.28ms median latency benchmarks
+- feat(spatial): build 2D geographic KD-Tree with Haversine pruning
